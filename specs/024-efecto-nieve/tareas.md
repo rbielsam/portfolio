@@ -1,6 +1,6 @@
 # Tareas — Efecto nieve activable desde el panel (Spec 024)
 
-Estado: **implementada y verificada en local; pendiente de publicación**.
+Estado: **completada y publicada**; nieve activa en producción.
 
 > Spec y plan aprobados por la persona usuaria. La spec manda: si algo no está definido, se para y se pregunta.
 >
@@ -174,8 +174,8 @@ Estado: **implementada y verificada en local; pendiente de publicación**.
 
 ### T8.3 — Publicación (solo con confirmación expresa)
 
-- [ ] Pedir confirmación explícita antes de publicar.
-- [ ] Ejecutar `deploy/publicar.sh`.
-- [ ] Verificar que la migración se aplica y que la web sigue respondiendo.
-- [ ] Activar la nieve desde el panel de producción y comprobar la web.
-- [ ] Revisar los logs de Laravel y de Nginx.
+- [x] Pedir confirmación explícita antes de publicar.
+- [x] Ejecutar `deploy/publicar.sh`.
+- [x] Verificar que la migración se aplica y que la web sigue respondiendo.
+- [x] Activar la nieve desde el panel de producción y comprobar la web.
+- [x] Revisar los logs de Laravel y de Nginx.
