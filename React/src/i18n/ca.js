@@ -111,6 +111,8 @@ export default {
   'perfil.bio': 'Biografia',
   'perfil.github': 'GitHub',
   'perfil.linkedin': 'LinkedIn',
+  'perfil.nieve': 'Efecte neu',
+  'perfil.nieve_ayuda': "Mostra flocs de neu animats a la web pública. S'aplica en recarregar la pàgina.",
   'perfil.foto': 'Foto de perfil',
   'perfil.sin_foto': 'Sense foto',
   'perfil.preview_alt': 'Vista prèvia de la foto de perfil',

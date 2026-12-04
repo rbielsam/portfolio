@@ -13,6 +13,7 @@ import Contacto from './components/sections/Contacto.jsx'
 import Login from './pages/Login.jsx'
 import AdminLayout from './pages/admin/AdminLayout.jsx'
 import Loading from './components/Loading.jsx'
+import Snowfall from './components/Snowfall.jsx'
 import useMediaQuery from './hooks/useMediaQuery.js'
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
@@ -26,6 +27,7 @@ import './styles/states.css'
 import './styles/admin.css'
 import './styles/contact.css'
 import './styles/login.css'
+import './styles/snowfall.css'
 
 const sections = {
   Inicio,
@@ -43,17 +45,20 @@ function PublicView() {
   const ActiveSection = sections[activeSection] || Inicio
 
   return (
-    <Layout nav={isMobile ? null : <NavButtons />}>
-      {isMobile && (
-        <>
-          <FloatingButton onClick={() => setIsSheetOpen((open) => !open)} />
-          <BottomSheet isOpen={isSheetOpen} onClose={() => setIsSheetOpen(false)}>
-            <NavButtons onNavigate={() => setIsSheetOpen(false)} />
-          </BottomSheet>
-        </>
-      )}
-      <ActiveSection />
-    </Layout>
+    <>
+      <Snowfall />
+      <Layout nav={isMobile ? null : <NavButtons />}>
+        {isMobile && (
+          <>
+            <FloatingButton onClick={() => setIsSheetOpen((open) => !open)} />
+            <BottomSheet isOpen={isSheetOpen} onClose={() => setIsSheetOpen(false)}>
+              <NavButtons onNavigate={() => setIsSheetOpen(false)} />
+            </BottomSheet>
+          </>
+        )}
+        <ActiveSection />
+      </Layout>
+    </>
   )
 }
 

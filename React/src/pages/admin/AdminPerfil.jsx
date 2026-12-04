@@ -91,6 +91,16 @@ function AdminPerfil() {
             disabled={!canEdit}
           />
         </label>
+        <label className="admin-form__check">
+          <input
+            type="checkbox"
+            checked={data?.snow_enabled === true}
+            onChange={(e) => setData({ ...data, snow_enabled: e.target.checked })}
+            disabled={!canEdit}
+          />
+          <span>{t('perfil.nieve')}</span>
+        </label>
+        <p className="admin-form__hint">{t('perfil.nieve_ayuda')}</p>
         <PhotoUploader
           currentPhoto={data?.photo_url || data?.photo || null}
           onUploaded={(result) => setData(result)}

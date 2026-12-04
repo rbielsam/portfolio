@@ -111,6 +111,8 @@ export default {
   'perfil.bio': 'Biography',
   'perfil.github': 'GitHub',
   'perfil.linkedin': 'LinkedIn',
+  'perfil.nieve': 'Snow effect',
+  'perfil.nieve_ayuda': 'Shows animated snowflakes on the public site. It applies when the page reloads.',
   'perfil.foto': 'Profile photo',
   'perfil.sin_foto': 'No photo',
   'perfil.preview_alt': 'Profile photo preview',

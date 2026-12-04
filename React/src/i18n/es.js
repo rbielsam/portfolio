@@ -111,6 +111,8 @@ export default {
   'perfil.bio': 'Biografía',
   'perfil.github': 'GitHub',
   'perfil.linkedin': 'LinkedIn',
+  'perfil.nieve': 'Efecto nieve',
+  'perfil.nieve_ayuda': 'Muestra copos de nieve animados en la web pública. Se aplica al recargar la página.',
   'perfil.foto': 'Foto de perfil',
   'perfil.sin_foto': 'Sin foto',
   'perfil.preview_alt': 'Vista previa de la foto de perfil',

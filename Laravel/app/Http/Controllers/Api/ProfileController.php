@@ -24,6 +24,7 @@ class ProfileController extends Controller
             'github_url' => ['nullable', 'url:http,https', 'max:255'],
             'linkedin_url' => ['nullable', 'url:http,https', 'max:255'],
             'photo' => ['nullable', 'string', 'max:255'],
+            'snow_enabled' => ['sometimes', 'boolean'],
         ]);
 
         if (! $profile) {
