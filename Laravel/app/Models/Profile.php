@@ -11,17 +11,13 @@ class Profile extends Model
 {
     protected $table = 'profile';
 
-    protected $fillable = ['name', 'title', 'bio', 'github_url', 'linkedin_url', 'photo', 'snow_enabled'];
+    protected $fillable = ['name', 'title', 'bio', 'github_url', 'linkedin_url', 'photo', 'snow_style'];
 
     protected $attributes = [
-        'snow_enabled' => false,
+        'snow_style' => 'off',
     ];
 
     protected $appends = ['photo_url'];
-
-    protected $casts = [
-        'snow_enabled' => 'boolean',
-    ];
 
     protected function photoUrl(): Attribute
     {

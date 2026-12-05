@@ -13,7 +13,7 @@ import Contacto from './components/sections/Contacto.jsx'
 import Login from './pages/Login.jsx'
 import AdminLayout from './pages/admin/AdminLayout.jsx'
 import Loading from './components/Loading.jsx'
-import Snowfall from './components/Snowfall.jsx'
+import SnowEffect from './components/SnowEffect.jsx'
 import useMediaQuery from './hooks/useMediaQuery.js'
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
@@ -46,7 +46,7 @@ function PublicView() {
 
   return (
     <>
-      <Snowfall />
+      <SnowEffect />
       <Layout nav={isMobile ? null : <NavButtons />}>
         {isMobile && (
           <>

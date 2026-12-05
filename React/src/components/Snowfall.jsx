@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react';
-import useFetch from '../hooks/useFetch.js';
 
 const DESKTOP_FLAKES = 80;
 const MOBILE_FLAKES = 40;
@@ -24,12 +23,10 @@ function prefersReducedMotion() {
 }
 
 function Snowfall() {
-  const { data } = useFetch('/profile');
   const canvasRef = useRef(null);
-  const enabled = data?.snow_enabled === true;
 
   useEffect(() => {
-    if (!enabled || prefersReducedMotion()) {
+    if (prefersReducedMotion()) {
       return undefined;
     }
 
@@ -121,9 +118,9 @@ function Snowfall() {
       window.removeEventListener('resize', resize);
       document.removeEventListener('visibilitychange', handleVisibility);
     };
-  }, [enabled]);
+  }, []);
 
-  if (!enabled || prefersReducedMotion()) {
+  if (prefersReducedMotion()) {
     return null;
   }
 

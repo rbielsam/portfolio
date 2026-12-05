@@ -130,21 +130,6 @@
   resize: vertical;
 }
 
-.admin-form__check {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.9rem;
-  font-weight: 500;
-}
-
-.admin-form__check input {
-  width: 1.1rem;
-  height: 1.1rem;
-  margin: 0;
-  accent-color: var(--admin-primary);
-}
-
 .admin-form__hint {
   font-size: 0.8rem;
   font-weight: 400;

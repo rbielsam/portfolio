@@ -91,14 +91,18 @@ function AdminPerfil() {
             disabled={!canEdit}
           />
         </label>
-        <label className="admin-form__check">
-          <input
-            type="checkbox"
-            checked={data?.snow_enabled === true}
-            onChange={(e) => setData({ ...data, snow_enabled: e.target.checked })}
+        <label className="admin-form__label">
+          {t('perfil.nieve')}
+          <select
+            className="admin-form__input"
+            value={data?.snow_style || 'off'}
+            onChange={(e) => setData({ ...data, snow_style: e.target.value })}
             disabled={!canEdit}
-          />
-          <span>{t('perfil.nieve')}</span>
+          >
+            <option value="off">{t('perfil.nieve_off')}</option>
+            <option value="classic">{t('perfil.nieve_clasico')}</option>
+            <option value="christmas">{t('perfil.nieve_navidad')}</option>
+          </select>
         </label>
         <p className="admin-form__hint">{t('perfil.nieve_ayuda')}</p>
         <PhotoUploader
