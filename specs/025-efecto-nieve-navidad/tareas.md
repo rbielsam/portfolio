@@ -1,6 +1,6 @@
 # Tareas — Efecto de nieve navideño y selector de estilo (Spec 025)
 
-Estado: **implementada, pendiente de publicación**.
+Estado: **completada y publicada**.
 
 > Spec y plan aprobados por la persona usuaria. La spec manda: si algo no está definido, se para y se pregunta.
 >
@@ -168,8 +168,8 @@ Estado: **implementada, pendiente de publicación**.
 
 ### T8.3 — Publicación (solo con confirmación expresa)
 
-- [ ] Pedir confirmación explícita antes de publicar.
-- [ ] Ejecutar `deploy/publicar.sh`.
-- [ ] Verificar que la migración se aplica y que el efecto clásico sigue activo.
-- [ ] Probar el efecto Navidad en producción.
-- [ ] Revisar los logs de Laravel y de Nginx.
+- [x] Pedir confirmación explícita antes de publicar.
+- [x] Ejecutar `deploy/publicar.sh`.
+- [x] Verificar que la migración se aplica y que el efecto clásico sigue activo.
+- [x] Probar el efecto Navidad en producción.
+- [x] Revisar los logs de Laravel y de Nginx.
