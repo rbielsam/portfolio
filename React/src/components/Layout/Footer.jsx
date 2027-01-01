@@ -6,7 +6,7 @@ function Footer() {
 
   return (
     <footer className="footer">
-      <p className="footer__title">© 2026 rbielsam</p>
+      <p className="footer__title">© {new Date().getFullYear()} rbielsam</p>
       <SocialLinks profile={data} variant="footer" />
     </footer>
   )

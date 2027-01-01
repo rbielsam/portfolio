@@ -4,21 +4,16 @@ Portfolio es un proyecto web para mostrar mi perfil profesional, proyectos, expe
 Su objetivo es presentar de forma clara mi perfil como desarrollador web y los proyectos realizados.
 
 ## Stack y estructura
-
-La arquitectura y las tecnologías principales del proyecto se definirán durante la fase de planificación.
-
-No asumir tecnologías, dependencias o decisiones de arquitectura que todavía no hayan sido definidas.
-
+- La arquitectura y las tecnologías principales del proyecto se definirán durante la fase de planificación.
+- No asumir tecnologías, dependencias o decisiones de arquitectura que todavía no hayan sido definidas.
 - `docs/`: documentación y decisiones generales del proyecto.
 - `specs/`: especificaciones de funcionalidades y sus planes y tareas.
 - `AGENTS.md`: reglas y convenciones permanentes que deben seguir los agentes.
 - `MEMORY.md`: estado del proyecto, decisiones relevantes y aprendizajes que deban conservarse.
 
 ## Comandos
-
-Los comandos de desarrollo, pruebas, lint y compilación se definirán cuando se establezca el stack del proyecto.
-
-No ejecutar ni asumir comandos de herramientas que todavía no hayan sido definidos.
+- Los comandos de desarrollo, pruebas, lint y compilación se definirán cuando se establezca el stack del proyecto.
+- No ejecutar ni asumir comandos de herramientas que todavía no hayan sido definidos.
 
 ## Convenciones
 

@@ -25,6 +25,11 @@
                 "/home/rbielsam/Projects/portfolio/Laravel/artisan",
                 "boost:mcp"
             ]
+        },
+        "resend": {
+            "type": "remote",
+            "url": "https://mcp.resend.com/mcp",
+            "enabled": true
         }
     }
 }
