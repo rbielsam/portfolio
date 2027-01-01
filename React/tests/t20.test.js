@@ -120,7 +120,7 @@ test('T20.11: Footer ya no usa h1 y conserva el año', () => {
   const footer = read('components/Layout/Footer.jsx');
 
   assert.ok(!footer.includes('<h1'), 'El pie aún tiene un <h1>');
-  assert.ok(footer.includes(String(new Date().getFullYear())), 'El pie debe seguir mostrando el año');
+  assert.ok(footer.includes('new Date().getFullYear()'), 'El pie debe calcular el año actual');
 });
 
 test('T20.12: client.js expone err.status y no descarta el mensaje del servidor', () => {

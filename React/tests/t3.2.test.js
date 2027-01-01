@@ -15,9 +15,10 @@ test('T3.2: Footer.jsx existe', () => {
 test('T3.2: Footer muestra el año como pie de página', () => {
   const content = readFileSync(join(rootDir, 'src/components/Layout/Footer.jsx'), 'utf8');
   assert.ok(
-    content.includes(String(new Date().getFullYear())),
-    'El footer debe mostrar el año actual'
+    content.includes('new Date().getFullYear()'),
+    'El footer debe calcular el año actual'
   );
+  assert.ok(content.includes('©'), 'El footer debe mostrar el copyright');
 });
 
 test('T3.2: Footer es un componente React válido', () => {
